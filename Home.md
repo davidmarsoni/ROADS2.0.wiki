@@ -3,7 +3,7 @@
 > **⏱️TL;DR**
 > Ce guide a pour but d'accompagner les étudiants, les encadrants et les spécialistes a la **réutilisation de données de recherche existantes** pour des travaux académiques (séminaires, Bachelor, Master) de manirère pratique.
 >
-> Au lieu de collecter de nouvelles données, ce guide a pour objectif de vous aider à trouver et exploiter des jeux de données déjà disponibles, tout en respectant les principes FAIR (Findable, Accessible, Interoperable, Reusable).
+> Au lieu de collecter de nouvelles données lors de vos recherchers, ce guide a pour objectif de vous aider à trouver et exploiter des jeux de données déjà disponibles, tout en respectant les principes FAIR (Findable, Accessible, Interoperable, Reusable).
 
 ## Sommaire
 
@@ -11,13 +11,13 @@
 2. [Les 4 Étapes Clés de la Réutilisation](#2-les-4-étapes-clés-de-la-réutilisation)
 3. [Rôles et Responsabilités](#3-rôles-et-responsabilités)
 4. [Checklist des Critères Minimaux](#4-checklist-des-critères-minimaux)
-5. [💡 Exemple Pratique & Jeu de Données (Sample)](#5--exemple-pratique--jeu-de-données-sample)
+5. [Exemple Pratique & Jeu de Données (Sample)](#5--exemple-pratique--jeu-de-données-sample)
 
 ---
 
 ## 1. Introduction
 
-La réutilisation (ou utilisation secondaire) des données de recherche consiste à exploiter des données existantes (sondages, statistiques, images, etc.) pour répondre à de nouvelles questions de recherche.
+La réutilisation de données de recherche consiste à exploiter des données existantes (sondages, statistiques, images, etc.) pour répondre à de nouvelles questions de recherche.
 
 Cette démarche est fortement encouragée car elle s'inscrit dans les principes **FAIR** :
 
@@ -26,11 +26,11 @@ Cette démarche est fortement encouragée car elle s'inscrit dans les principes 
 * **I**nteroperable (Interopérables)
 * **R**eusable (Réutilisables)
 
----
+Cela permet en genéral de gagner du temps, d'accéder à des données difficiles à collecter soi-même. De plus cela peut permettre de faire des analyses comparatives ou de valider des résultats à partir de données indépendantes.
 
 ## 2. Les 4 Étapes Clés de la Réutilisation
-
-Pour mener à bien un projet basé sur des données secondaires, suivez ce processus structuré :
+Pour mener à bien un projet basé sur des données secondaires (réeutilisée), vous pouvez suivre les étapes suivantes :
+![Étapes de la réutilisation](etapes-cle-reutilisation.png)
 
 ### Étape 1 : Définir la question de recherche
 
@@ -39,7 +39,7 @@ Il existe deux approches principales :
 * **Scénario A (De la question aux données) :** Vous formulez d'abord une question de recherche, puis vous cherchez le jeu de données capable d'y répondre.
 * **Scénario B (Des données à la question) :** Vous explorez des jeux de données existants et vous développez une question de recherche en fonction de ce qui est disponible.
 
-Dans les cas réel ces deux aproaches sont souvent combinées. L'important est de rester flexible et de s'adapter à ce que vous trouvez.
+Dans les cas réels ces deux aproaches sont souvent combinées. L'important est de rester flexible et de s'adapter à ce que vous trouvez.
 
 ### Étape 2 : Rechercher les données
 
@@ -65,7 +65,27 @@ Une fois les données validées, vous pouver les analyser pour répondre à votr
 
 ---
 
-## 3. Rôles et Responsabilités TODO
+## 3. Rôles et Responsabilités
+
+Dans un projet de réutilisation de données, trois acteurs sont impliqués :
+
+### Étudiant
+
+* Rechercher, évaluer et analyser les données.
+* Documenter le processus et justifier les choix méthodologiques.
+* Citer les jeux de données utilisés selon les normes académiques (APA, etc.).
+
+### Encadrant
+
+* Guider la formulation de la question de recherche et adapte les exigences à la charge de travail réelle (recherche + nettoyage des données).
+* Vérifier que l'étudiant dispose des compétences et des outils nécessaires.
+* Aider à interpréter les licences et les consentements, notamment pour les données sensibles.
+
+### Spécialiste (Data Steward, Bibliothécaire, etc.)
+
+* Proposer des formations sur les stratégies de recherche dans les dépôts de données.
+* Accompagner étudiants et encadrants dans l'évaluation de la qualité des données et la rédaction de plans de gestion de données (DMP).
+
 
 ## 4. Checklist des critères minimaux pour la réutilisation des données
 
@@ -78,23 +98,23 @@ La checklist suivante est un outils pratique pour aider à évaluer rapidement l
 
 ### Évaluation de la qualité
 
-#### 📄 Contenu
+#### Contenu
 
 * [ ] **Documentation :** Est ce que le jeu de donnée contient un fichier explicatif (*Readme*, *Codebook*)  pour comprendre les variables et la méthode de collecte.
 * [ ] **Niveau d'agrégation :** Les données sont suffisamment non traitées (pas agrégées / calculée) pour permettre l'analyse requise par le projet.
 * [ ] **Fiabilité :** La source est crédible et il n'y a pas de suspicion de manipulation.
 
-#### 🔧 Technique
+#### Technique
 
 * [ ] **Accessibilité :** Le jeu de données est accessible via un format standard (CSV, Excel, etc.) et peut être ouvert avec des outils accessibles (Open Source ou gratuits).
 * [ ] **Compétences :** L'étudiant possède les connaissances nécessaires pour utiliser le logiciel d'analyse.
 * [ ] **Infrastructure :** L'infrastructure nécessaire au stockage et au traitement des données est disponible pour le projet prévu. (espace de stockage, puissance de calcul, etc.)
 
-#### ⚖️ Juridique
+#### Juridique
 
 * [ ] **Droits d'utilisation :** Les conditions de réutilisation (licences, consentements) sont explicitement énoncées et autorisent le projet.
 TODO need to see to explain licenses and consents in more detail
 
 ---
 
-## 5. 💡 Exemple Pratique & Jeu de Données (Sample)
+## 5. Exemple Pratique & Jeu de Données (Sample)
